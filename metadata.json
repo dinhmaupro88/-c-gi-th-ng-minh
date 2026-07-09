@@ -1,0 +1,8 @@
+{
+  "name": "Trình đọc giờ thông minh",
+  "description": "Lightweight hourly announcer with natural voice, custom MP3s, quiet mode, and personalized wake-up and bedtime reminders for your day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

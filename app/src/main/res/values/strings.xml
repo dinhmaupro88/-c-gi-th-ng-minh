@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Đọc Giờ Tự Động</string>
+    <string name="hourly_service_running">Dịch vụ đọc giờ tự động đang chạy</string>
+    <string name="hourly_service_desc">Đọc giờ mỗi giờ sử dụng giọng nói tự nhiên.</string>
+</resources>
